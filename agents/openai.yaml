@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume Signal Crafter"
+  short_description: "Turn a JD into a targeted HTML resume"
+  default_prompt: "Use $resume-signal-crafter to build a targeted A4 HTML resume from this JD and my background."
